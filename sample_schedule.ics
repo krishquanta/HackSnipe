@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HackSnipe//Sample Personal Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sample-study-01@hacksnipe.local
+DTSTAMP:20261126T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Algorithms & System Design Study Session
+LOCATION:Campus Library
+DESCRIPTION:Full-day peer prep session.
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-interview-02@hacksnipe.local
+DTSTAMP:20261126T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Summer Internship Technical Screen
+LOCATION:Zoom
+DESCRIPTION:Full-day interview schedule block.
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-exam-03@hacksnipe.local
+DTSTAMP:20261126T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Distributed Systems Lab Exam
+LOCATION:Room CS-204
+DESCRIPTION:Full-day graded lab evaluation (overlaps Dec 6-8 sprint).
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-viva-04@hacksnipe.local
+DTSTAMP:20261126T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:End-Sem Project Viva
+LOCATION:Academic Block B
+DESCRIPTION:Full-day final semester project presentation (overlaps Dec 10-12 window).
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-workshop-05@hacksnipe.local
+DTSTAMP:20261126T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:University Winter Robotics Workshop
+LOCATION:Main Auditorium
+DESCRIPTION:Full-day hands-on workshop (all-day block).
+END:VEVENT
+END:VCALENDAR
